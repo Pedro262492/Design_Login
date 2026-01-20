@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="navbar">
+
+<img onclick="noturno()" src="moon.png" id="tema_noturno" class="ativo">
+<img onclick="claro()" src="sun.png" id="tema_claro" class="nao_ativo">
+
+        <p>Reportar erro</p>
+
+    <p>Suporte</p>
+</div>
+
+    <video id="video" class="ativo" src="fundo_test.mp4" muted autoplay loop disablepictureinpicture></video>
+    <video id="video_noturno" class="nao_ativo" src="fundo_noturno.mp4" muted autoplay loop disablepictureinpicture></video>
+
+    <div class="quadro_login" id="quadro">
+
+    <h2>Login</h2>
+    <p id="mensagem" class="mensagem">usuario ou senha incorretos</p>
+<input type="text" placeholder="User" id="User">
+<br>
+<input type="password" id="password">
+<br><br><br>
+<button id="fazerlogin"><b>fazer login</b></button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
